@@ -1,8 +1,8 @@
 # Hola, soy Vicente 👋
 
-Soy analista programador y arquitecto de software en Mercedes-Benz, en Madrid. Llevo desde 2014 desarrollando en Java: microservicios con Spring Boot, DDD y arquitectura hexagonal. Me interesan especialmente la orquestación de procesos con Camunda 8 y BPMN, las aplicaciones con Vaadin y el desarrollo asistido por IA. Lo que voy aprendiendo lo cuento en [Javacadabra](https://javacadabra.vercel.app/).
+Soy analista programador y arquitecto de software en Mercedes-Benz, en Madrid. Llevo desde 2014 desarrollando en Java: microservicios con Spring Boot, DDD y arquitectura hexagonal. Me interesan especialmente la orquestación de procesos con Camunda 8 y BPMN, las aplicaciones con Vaadin y el desarrollo asistido por IA. Lo que voy aprendiendo lo cuento en [JavaCadabra](https://java-cadabra.github.io/).
 
-🌐 [Web](https://vicente-priego-aviles.github.io/) · 📄 [CV](https://vicente-priego-aviles.github.io/cv/) · ✍️ [Javacadabra](https://javacadabra.vercel.app/) · ✉️ Contacto: próximamente
+🌐 [Web](https://vicente-priego-aviles.github.io/) · 📄 [CV](https://vicente-priego-aviles.github.io/cv/) · ✍️ [JavaCadabra](https://java-cadabra.github.io/) · ✉️ Contacto: próximamente
 <!-- LinkedIn: añadir aquí « · 💼 [LinkedIn](URL)» cuando exista -->
 
 ## Tecnologías
@@ -44,9 +44,9 @@ Más proyectos en la [web](https://vicente-priego-aviles.github.io/).
 
 ## Hi, I'm Vicente 👋
 
-I'm an analyst developer and software architect at Mercedes-Benz, in Madrid. I've been building with Java since 2014: microservices with Spring Boot, DDD and hexagonal architecture. I'm especially into process orchestration with Camunda 8 and BPMN, Vaadin applications and AI-assisted development. I write about what I learn on [Javacadabra](https://javacadabra.vercel.app/) (in Spanish).
+I'm an analyst developer and software architect at Mercedes-Benz, in Madrid. I've been building with Java since 2014: microservices with Spring Boot, DDD and hexagonal architecture. I'm especially into process orchestration with Camunda 8 and BPMN, Vaadin applications and AI-assisted development. I write about what I learn on [JavaCadabra](https://java-cadabra.github.io/en/) (in Spanish).
 
-🌐 [Website](https://vicente-priego-aviles.github.io/en/) · 📄 [CV](https://vicente-priego-aviles.github.io/en/cv/) · ✍️ [Javacadabra](https://javacadabra.vercel.app/) · ✉️ Contact: coming soon
+🌐 [Website](https://vicente-priego-aviles.github.io/en/) · 📄 [CV](https://vicente-priego-aviles.github.io/en/cv/) · ✍️ [JavaCadabra](https://java-cadabra.github.io/en/) · ✉️ Contact: coming soon
 
 ### Featured projects
 
