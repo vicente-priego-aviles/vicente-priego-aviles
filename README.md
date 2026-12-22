@@ -1,11 +1,11 @@
 # Hola, soy Vicente 👋
 
-Soy analista programador y arquitecto de software en Mercedes-Benz, en Madrid. Llevo desde 2014 desarrollando en Java: microservicios con Spring Boot, DDD y arquitectura hexagonal. Me interesan especialmente la orquestación de procesos con Camunda 8 y BPMN, las aplicaciones con Vaadin y el desarrollo asistido por IA. Lo que voy aprendiendo lo cuento en [JavaCadabra](https://java-cadabra.github.io/).
+Soy analista programador y arquitecto de software en Mercedes-Benz, en Madrid. Programo en Java desde 2001 y me dedico a ello profesionalmente desde 2014: microservicios con Spring Boot, DDD y arquitectura hexagonal. Me interesan especialmente la orquestación de procesos con Camunda 8 y BPMN, las aplicaciones con Vaadin y el desarrollo asistido por IA. Lo que voy aprendiendo lo cuento en [JavaCadabra](https://java-cadabra.github.io/).
 
 🌐 [Web](https://vicente-priego-aviles.github.io/) · 📄 [CV](https://vicente-priego-aviles.github.io/cv/) · ✍️ [JavaCadabra](https://java-cadabra.github.io/) · ✉️ Contacto: próximamente
 <!-- LinkedIn: añadir aquí « · 💼 [LinkedIn](URL)» cuando exista -->
 
-<img src="imagenes/vicente-java.es.svg" width="640" alt="Ventana de editor con Vicente.java: Vicente Priego, analista programador y arquitecto, con Java desde 2014. Spring Boot, Camunda 8 y Vaadin.">
+<img src="imagenes/vicente-java.es.svg" width="640" alt="Ventana de editor con Vicente.java: Vicente Priego, analista programador y arquitecto, con Java desde 2001. Spring Boot, Camunda 8 y Vaadin.">
 
 ## Tecnologías
 
@@ -46,11 +46,11 @@ Más proyectos en la [web](https://vicente-priego-aviles.github.io/).
 
 ## Hi, I'm Vicente 👋
 
-I'm an analyst developer and software architect at Mercedes-Benz, in Madrid. I've been building with Java since 2014: microservices with Spring Boot, DDD and hexagonal architecture. I'm especially into process orchestration with Camunda 8 and BPMN, Vaadin applications and AI-assisted development. I write about what I learn on [JavaCadabra](https://java-cadabra.github.io/en/) (in Spanish).
+I'm an analyst developer and software architect at Mercedes-Benz, in Madrid. I've been coding in Java since 2001, and professionally since 2014: microservices with Spring Boot, DDD and hexagonal architecture. I'm especially into process orchestration with Camunda 8 and BPMN, Vaadin applications and AI-assisted development. I write about what I learn on [JavaCadabra](https://java-cadabra.github.io/en/) (in Spanish).
 
 🌐 [Website](https://vicente-priego-aviles.github.io/en/) · 📄 [CV](https://vicente-priego-aviles.github.io/en/cv/) · ✍️ [JavaCadabra](https://java-cadabra.github.io/en/) · ✉️ Contact: coming soon
 
-<img src="imagenes/vicente-java.en.svg" width="640" alt="Editor window with Vicente.java: Vicente Priego, analyst developer and architect, using Java since 2014. Spring Boot, Camunda 8 and Vaadin.">
+<img src="imagenes/vicente-java.en.svg" width="640" alt="Editor window with Vicente.java: Vicente Priego, analyst developer and architect, using Java since 2001. Spring Boot, Camunda 8 and Vaadin.">
 
 ### Featured projects
 
